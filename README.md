@@ -1,16 +1,13 @@
-## Hi there 👋
+![FinTech Core Banner](PROFILE_BANNER.png)
 
-<!--
-**RMchel/RMchel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Algorithmic Trading Infrastructure & Deterministic Financial AI
 
-Here are some ideas to get you started:
+Architecting low-latency execution engines, cross-exchange market radars, and multi-agent LLM verification pipelines with strict zero-hallucination guardrails.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Core Engineering Focus
+- **Quantitative Execution & Market Radars:** Real-time orderbook anomaly detection, cross-market premium tracking, and automated risk-guarded execution.
+- **Deterministic AI & Fact-Auditing:** Blind double-check validation, source-anchored financial data matrices, and automated CI dataset verification.
+- **Zero-Dependency FinTech Tooling:** High-reliability Python engines built for autonomous 24/7 operation.
+
+#### Featured Open-Source Lab
+- **[Purchasing Power & LLM Fact-Audit Studio](https://github.com)** — Cross-asset purchasing power converter (2015–2026) & deterministic numerical fact-checker for LLM outputs.
