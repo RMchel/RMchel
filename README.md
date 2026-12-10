@@ -1,13 +1,15 @@
-![FinTech Core Banner](PROFILE_BANNER.png)
+![FinTech Core Banner](https://github.com)
 
-### Algorithmic Trading Infrastructure & Deterministic Financial AI
+### Python QA Automation, FinTech Execution & Deterministic AI Systems
 
-Architecting low-latency execution engines, cross-exchange market radars, and multi-agent LLM verification pipelines with strict zero-hallucination guardrails.
+Building zero-dependency Python testing suites, pre-release QA auditors, low-latency market radars, and zero-hallucination multi-agent pipelines.
 
-#### Core Engineering Focus
-- **Quantitative Execution & Market Radars:** Real-time orderbook anomaly detection, cross-market premium tracking, and automated risk-guarded execution.
-- **Deterministic AI & Fact-Auditing:** Blind double-check validation, source-anchored financial data matrices, and automated CI dataset verification.
-- **Zero-Dependency FinTech Tooling:** High-reliability Python engines built for autonomous 24/7 operation.
+#### Core Engineering & B2B Services
+- **Python QA Automation & Pre-Release Audits:** Automated REST API contract verification (`pytest`, `httpx`), Playwright E2E suites, negative boundary stress tests, and self-contained HTML reports (`qa-audit-starter-kit`).
+- **Quantitative Trading & Market Microstructure:** Real-time L2 orderbook anomaly detection, iceberg tracking, and automated risk-guarded execution.
+- **Deterministic AI & Data Verification:** Multi-agent governance (`AI_CEO_Brain`), financial OHLCV healing (`OHLCV-doctor`), and look-ahead bias detection (`Lookahead-leak-detector`).
 
-#### Featured Open-Source Lab
-- **[Purchasing Power & LLM Fact-Audit Studio](https://github.com)** — Cross-asset purchasing power converter (2015–2026) & deterministic numerical fact-checker for LLM outputs.
+#### Search Keywords & Stack
+`Python 3.12` • `Pytest` • `Playwright` • `REST API Testing` • `SDET` • `Pre-Release QA Audit` • `Security Hygiene` • `FinTech` • `Algorithmic Trading` • `Deterministic AI`
+
+*Available for fixed-price B2B QA audits & Python automation (USDT globally / Self-Employed contract in RU).*
